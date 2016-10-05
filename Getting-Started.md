@@ -12,12 +12,12 @@
 
 ### EASY WAY
 1. Include OOM
- ```
+```
    require_once "path/to/OOM.php";
 ```
 2. Use OOM's factory_f method to create a new object that will return a object of the class OOM referring to the parameter.
 ```
-   $sales = OOM::factory_f("sales");
+$sales = OOM::factory_f("sales");
 ```
 3. You're done, now "$sales" can use all OOM methods.
 
@@ -36,6 +36,7 @@
 ?>
 ```
 _where "$this->model_name" it's the name of your table._
+
 2. Requiere the class, and you'll be ready to go.
 ```
 requiere 'Model.php'
